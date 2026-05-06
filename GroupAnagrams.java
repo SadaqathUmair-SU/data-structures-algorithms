@@ -44,6 +44,6 @@ class GroupAnagrams {
     System.out.println("Input:  " + Arrays.toString(strs));
     List<List<String>> groups = sol.groupAnagrams(strs);
     System.out.println("Groups: " + groups);
-    System.out.println();
+    
   }
 }
